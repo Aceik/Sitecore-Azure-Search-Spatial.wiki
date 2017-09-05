@@ -8,9 +8,21 @@ Use this page if your familar with setting up Helix based solutions.  A good sta
 4. Open and build the project in Visual Studio 
 5. Open the cmd prompt and navigate to the repository folder (solution folder) from step 2.
 4. Run "npm install"
+5. Run "gulp Z-Search-Disable-Lucene-Configs"
+5. Run "gulp Z-Search-Enable-Azure-Configs"
 5. Run "gulp"
 * Gulp will now build the project and copy all the files required over the top of the Vanilla install you just setup with SIM.
 * Unicorn will also run at the end of the "default" gulp task. 
+6. Login into the Sitecore CMS backend.
+7. Publish the entire site.
+8. Rebuild the index called ""
 
-If you get an error at the end saying** > Error: stdout maxBuffer exceeded**  simply run the cmd "gulp 05-Sync-Unicorn" from the command line to finish installation.
+
+***
+
+If you get an error at the end saying** > Error: stdout maxBuffer exceeded** 
+The best thing to do is navigate to the unicorn console.
+http://sc82u5.dev.local/unicorn.aspx
+
+Sync all the projects in the console.
 
