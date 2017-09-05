@@ -5,6 +5,12 @@ Use this page if your familar with setting up Helix based solutions.  A good sta
 3. Locate the file C:\Projects\Spatial\src\Foundation\Spatial\Code\App_Config\ConnectionStrings.config.transform.example
 *  Copy and rename to ConnectionStrings.config.transform
 *  From your Azure Console obtain your apiKey and service URL and update the file ConnectionStrings.config.transform to include these. 
-3. Open the cmd prompt and navigate to the repository folder from step 2.
+4. Open and build the project in Visual Studio 
+5. Open the cmd prompt and navigate to the repository folder (solution folder) from step 2.
 4. Run "npm install"
 5. Run "gulp"
+* Gulp will now build the project and copy all the files required over the top of the Vanilla install you just setup with SIM.
+* Unicorn will also run at the end of the "default" gulp task. 
+
+If you get an error at the end saying** > Error: stdout maxBuffer exceeded**  simply run the cmd "gulp 05-Sync-Unicorn" from the command line to finish installation.
+
