@@ -8,7 +8,7 @@ Use this page if your familar with setting up Helix based solutions.  A good sta
 4. Open and build the project in Visual Studio 
 5. Open the cmd prompt and navigate to the repository folder (solution folder) from step 2.
 4. Run "npm install"
-5. Run "gulp Z-Search-Disable-Lucene-Configs"
+5. Run "gulp Z-Search-Disable-Lucene-Configs"  (If it fails the first time, run it through a 2nd time)
 5. Run "gulp Z-Search-Enable-Azure-Configs"
 5. Run "gulp"
 * Gulp will now build the project and copy all the files required over the top of the Vanilla install you just setup with SIM.
