@@ -7,15 +7,17 @@ Use this page if your familar with setting up Helix based solutions.  A good sta
 *  From your Azure Console obtain your apiKey and service URL and update the file ConnectionStrings.config.transform to include these. 
 4. Open and build the project in Visual Studio 
 5. Open the cmd prompt and navigate to the repository folder (solution folder) from step 2.
-4. Run "npm install"
-5. Run "gulp Z-Search-Disable-Lucene-Configs"  (If it fails the first time, run it through a 2nd time)
-5. Run "gulp Z-Search-Enable-Azure-Configs"
-5. Run "gulp"
+6. Run "npm install"
+7. Run "gulp Z-Search-Disable-Lucene-Configs"  (If it fails the first time, run it through a 2nd time)
+8. Run "gulp Z-Search-Enable-Azure-Configs"
+9. Run "gulp"
 * Gulp will now build the project and copy all the files required over the top of the Vanilla install you just setup with SIM.
 * Unicorn will also run at the end of the "default" gulp task. 
-6. Login into the Sitecore CMS backend.
-7. Publish the entire site.
-8. Rebuild the indexes from the control panel in the CMS. 
+10. Login into the Sitecore CMS backend.
+11. Publish the entire site.
+12. Rebuild the indexes from the control panel in the CMS.
+13. You can now browse to the homepage and give the demo a try! 
+
 
 
 
