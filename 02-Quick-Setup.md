@@ -15,7 +15,7 @@ Use this page if your familar with setting up Helix based solutions.  A good sta
 * Unicorn will also run at the end of the "default" gulp task. 
 6. Login into the Sitecore CMS backend.
 7. Publish the entire site.
-8. Rebuild the indexes. As per ![Picture](https://drive.google.com/a/aceik.com.au/file/d/0Bwdd7ZyO3yJySUVzb2M0cWh6THc/view?usp=sharing)
+8. Rebuild the indexes from the control panel in the CMS. 
 
 
 
