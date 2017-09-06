@@ -1,6 +1,6 @@
 Use this page if your familar with setting up Helix based solutions.  A good starting point would be to have at least setup [habitat](https://github.com/Sitecore/Habitat) before.
 
-1. Install a fresh website of Sitecore 8.2.5 with SIM.  (WFFM is not required)
+1. Install a fresh website of Sitecore 8.2.5 with SIM.  (WFFM is not required, Disable MongoDb)
 2. Checkout this repository (for example to: C:\Projects\Spatial)
 3. Locate the file C:\Projects\Spatial\src\Foundation\Spatial\Code\App_Config\ConnectionStrings.config.transform.example
 *  Copy and rename to ConnectionStrings.config.transform
