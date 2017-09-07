@@ -27,6 +27,17 @@ Update the file connectionstrings.config
 `  <add name="cloud.search"`
   	`connectionString="serviceUrl=https://YOURPREFIX.search.windows.net;apiVersion=2015-02-28-Preview;apiKey=YOURKEY"/>`
 
+## Search Crawler
+- You can update the root Sitecore path if your site has a different structure.  Look in the files
+- Update Foundation.CloudSpatialSearch.Master.Index.config  or Foundation.CloudSpatialSearch.Web.Index.config
+`<locations hint="list:AddCrawler">`
+                            `<crawler type="Sitecore.ContentSearch.SitecoreItemCrawler, Sitecore.ContentSearch">`
+                                `<Database>master</Database>`
+                                `<Root>/sitecore/content/Home</Root>`
+                            `</crawler>`
+                        `</locations>`
+
+
 
 
 
