@@ -9,8 +9,8 @@ Instructions for installing the Sitecore Package.
 
 ### Installation Testing
 If you would like to test out the Spatial Search try the following steps:
-1. Create a new based template (For example: `/sitecore/templates/Project/Common/Content Types/Office`)
-2. In the new based template make it inherit from:
+1. Create a new template (For example: `/sitecore/templates/Project/Common/Content Types/Office`)
+2. In the new template make it inherit from:
 * /sitecore/templates/Foundation/Spatial/_hasCoordinate
 * /sitecore/templates/Foundation/Spatial/_hasPlaceName
 3. Create some new Sitecore items based on your new template under `/sitecore/content/Home`
