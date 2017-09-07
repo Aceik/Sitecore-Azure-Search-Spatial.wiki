@@ -21,6 +21,12 @@ If you wish to change the name of the new index.
 - Also change the file Aceik.Foundation.CloudSpatialSearch.IndexRead.Searching.IndexConfiguration.cs
  `public string IndexName => Sitecore.Configuration.Settings.GetSetting("developerName") + "{0}_geo_index";`
 
+## Connection Strings
+You will need to obtain your Azure Search Index URL and the api key to connect. 
+Update the file connectionstrings.config
+`  <add name="cloud.search"`
+  	`connectionString="serviceUrl=https://YOURPREFIX.search.windows.net;apiVersion=2015-02-28-Preview;apiKey=YOURKEY"/>`
+
 
 
 
