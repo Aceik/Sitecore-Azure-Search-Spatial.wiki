@@ -4,3 +4,5 @@ Instructions for installing the Sitecore Package.
 - Switch on Azure Search Configs.  [Instructions Here.](./04-Turn-on-the-Azure-Search-Configs)
 - Add a new connection string for Azure Search into the connectionstrings.config  [Instructions Here.](./03-Settings-and-Customisations)
 - Install the package. 
+- Rebuild all the indexes via the control panel.  
+- Verify indexes are visible in Azure Portal.
