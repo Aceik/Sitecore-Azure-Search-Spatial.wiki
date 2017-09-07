@@ -17,7 +17,7 @@ Your indexed EDM.GeographyPoint field will be constructed with the Prefix + this
 If you wish to change the name of the new index. 
 - Update Foundation.CloudSpatialSearch.Master.Index.config  or Foundation.CloudSpatialSearch.Web.Index.config
 - Change the ID attribute index node.  `<index id="$(developerName)master_geo_index"`
-- As this is a cloud index you may want each developer connecting to the index to have a different index name. In this case set new variable `<sc.variable name="developerName" value="developer_" />` in the file Foundation.CloudSpatialSearch.config
+- As this is a cloud index you may want each developer connecting to the index to have a different index name. In this case set the variable `<sc.variable name="developerName" value="developer_" />` in the file Foundation.CloudSpatialSearch.config
 - Also change the file Aceik.Foundation.CloudSpatialSearch.IndexRead.Searching.IndexConfiguration.cs
  `public string IndexName => Sitecore.Configuration.Settings.GetSetting("developerName") + "{0}_geo_index";`
 
