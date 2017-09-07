@@ -30,4 +30,5 @@ Example from within a controller action:
 _Ideally IIndexConfiguration, IDistanceCalculatorService and ISpatialSearchService are injected using a DI container._
 
 Key Search method:
+
 `var results = spatialSearch.GetSpatialResultsByDistance(new Location(lat, longitude), radius, maxResults);`
