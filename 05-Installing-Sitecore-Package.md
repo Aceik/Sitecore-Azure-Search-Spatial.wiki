@@ -18,4 +18,4 @@ If you would like to test out the Spatial Search try the following steps:
 * Try this website for Lat Long lookup: http://www.latlong.net/
 4. Edit the Home item presentation details (/sitecore/content/Home)  and add the rendering called "Spatial Results Test" to the placeholder "page-body".  (_Ensure your Layout has this placeholder_)
 5. Publish all items just created and updated. 
-6. Load the homepage, you should see a list of the spatial items just created and there distances from QLD Australia. 
+6. Load the homepage, you should see a list of the spatial items just created and the distances from QLD Australia. 
