@@ -11,7 +11,7 @@ Foundation.CloudSpatialSearch.config
 This prefix will control which fields are considered to be EDM.GeographyPoint by the spatial search index.
 - `<sc.variable name="GeoJsonFieldName" value="location" />`
 Your indexed EDM.GeographyPoint field will be constructed with the Prefix + this setting = "geo_location"
-- Locate the file SpatialSearchResultItem.cs and change the [JsonProperty("geo_location")]  for deserialsation.
+- Locate the file SpatialSearchResultItem.cs and change the `[JsonProperty("geo_location")]`  for deserialisation.
 
 ## Index Name
 If you wish to change the name of the new index. 
