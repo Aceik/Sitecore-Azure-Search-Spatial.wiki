@@ -15,3 +15,7 @@ Setup is based on the habitat sample project. So please head on over to:
 All other resources are [as per habitat resources guide.](https://github.com/Sitecore/Habitat/wiki/02-Resources)
 
 # Searching
+
+`List<SpatialSearchResultItem> GetSpatialResultsByDistance(Geocoding.Location coordinate, double searchRadius, int maxResults = 50);`
+
+    IndexConfiguration
