@@ -1,6 +1,6 @@
 This page assumes that you [have already installed the Sitecore Package.](05-Installing-Sitecore-Package)
 
-## Usage
+## Setup
 1. Create a new template that inherits from the following templates 
 * /sitecore/templates/Foundation/Spatial/_hasCoordinate
 * /sitecore/templates/Foundation/Spatial/_hasPlaceName
@@ -11,11 +11,27 @@ This page assumes that you [have already installed the Sitecore Package.](05-Ins
 * In the same file include any other fields you would like indexed under:
 `<include hint="list:AddIncludedField">`
 
-## Usage
+3. Re-Index and make sure GeoJson data has been stored in the Azure Search Index.  (check via the Azure portal)
+
+## Development
+
+Searching can be done via 
+`Aceik.Foundation.CloudSpatialSearch.IndexRead.Searching.Services.SpatialSearchService`
+or
+`Aceik.Foundation.CloudSpatialSearch.IndexRead.Searching.Services.SpatialSearchToLinqService`
+
+Both of these implement the interface ISpatialSearchService
+- SpatialSearchService  - Directly queries the Azure Search Index.
+                        - Ordering and results limits are all adjustable.
+- SpatialSearchToLinqService  - Uses Sitecore's ContentSearchManager to provide a LINQ based implementation. 
+                              - Ordering not working and capped at 50 results due to Sitecore Query implementation stripping these additional parameters out.  
+
+
 
 ## Customisation
 To learn how to change:
 * Index Name
 * Field Names
 * Indexed Templates
+
 Please see [Settings](./03-Settings-and-Customisations)
