@@ -31,4 +31,4 @@ _Ideally IIndexConfiguration, IDistanceCalculatorService and ISpatialSearchServi
 
 Key Search method:
 
-`var results = spatialSearch.GetSpatialResultsByDistance(new Location(lat, longitude), radius, maxResults);`
+    var results = spatialSearch.GetSpatialResultsByDistance(new Location(lat, longitude), radius, maxResults);
