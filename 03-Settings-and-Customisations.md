@@ -30,12 +30,30 @@ Update the file connectionstrings.config
 ## Search Crawler
 - You can update the root Sitecore path if your site has a different structure.  Look in the files
 - Update Foundation.CloudSpatialSearch.Master.Index.config  or Foundation.CloudSpatialSearch.Web.Index.config
-    <locations hint="list:AddCrawler">
-    <crawler type="Sitecore.ContentSearch.SitecoreItemCrawler, Sitecore.ContentSearch">
-    <Database>master</Database>
-    <Root>/sitecore/content/Home</Root>
-    </crawler>
-    </locations>
+    `<Root>/sitecore/content/Home</Root>`
+
+- If your installing this via the Sitecore package you will want to update the template filter. 
+- This restricts indexing to only the templates specified. 
+- Update the file Foundation.CloudSpatialSearch.config
+- Look for `<include hint="list:AddIncludedTemplate">`
+- Add your template or change the current entry to match the template your items will be based on. 
+- `<Office>{1FE24C92-7A2E-47B9-840F-293DFC53D917}</Office>`
+
+- Currently the spatial index is not searching all fields.
+- You can specify additional fields under the node
+- `<include hint="list:AddIncludedField">`
+
+## Spatial Template Items
+- The template your Sitecore items are based on should inherit from:
+1. /sitecore/templates/Foundation/Spatial/_hasCoordinate
+2. /sitecore/templates/Foundation/Spatial/_hasPlaceName
+
+If you wish to use other templates, simply update the code in Aceik.Foundation.CloudSpatialSearch.IndexWrite.Computed.GeoLocationField to use the coordinate fields you require.
+- `var lat = sitecoreIndexable.Item.Fields[Templates.Office.Fields.Latitude].Value;`
+- `var longitude = sitecoreIndexable.Item.Fields[Templates.Office.Fields.Longitude].Value;`
+
+
+
 
 
 
