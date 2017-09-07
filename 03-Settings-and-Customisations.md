@@ -30,12 +30,12 @@ Update the file connectionstrings.config
 ## Search Crawler
 - You can update the root Sitecore path if your site has a different structure.  Look in the files
 - Update Foundation.CloudSpatialSearch.Master.Index.config  or Foundation.CloudSpatialSearch.Web.Index.config
-`<locations hint="list:AddCrawler">`
-                            `<crawler type="Sitecore.ContentSearch.SitecoreItemCrawler, Sitecore.ContentSearch">`
-                                `<Database>master</Database>`
-                                `<Root>/sitecore/content/Home</Root>`
-                            `</crawler>`
-                        `</locations>`
+    <locations hint="list:AddCrawler">
+    <crawler type="Sitecore.ContentSearch.SitecoreItemCrawler, Sitecore.ContentSearch">
+    <Database>master</Database>
+    <Root>/sitecore/content/Home</Root>
+    </crawler>
+    </locations>
 
 
 
