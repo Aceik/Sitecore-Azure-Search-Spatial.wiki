@@ -33,7 +33,7 @@ Setup is based on the habitat sample project. So please head on over to:
 * It does not require WFFM (as compared to the habitat example site)
 All other resources are [as per habitat resources guide.](https://github.com/Sitecore/Habitat/wiki/02-Resources)
 
-# Sitecore package Prerequisites
+# Sitecore Package Prerequisites
 * Sitecore 8.2
 * Azure Search Index Provider enabled. 
 
