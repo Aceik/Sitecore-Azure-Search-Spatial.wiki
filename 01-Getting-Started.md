@@ -18,4 +18,11 @@ All other resources are [as per habitat resources guide.](https://github.com/Sit
 
 `List<SpatialSearchResultItem> GetSpatialResultsByDistance(Geocoding.Location coordinate, double searchRadius, int maxResults = 50);`
 
-    IndexConfiguration
+        public JsonResult GetMapPoints(double lat, double longitude, double radius, int maxResults = 50)
+        {
+            IIndexConfiguration indexConfig = new IndexConfiguration();
+            IDistanceCalculatorService distanceCalculator = new DistanceCalculatorService();
+            ISpatialSearchService spatialSearch = new SpatialSearchService(indexConfig, distanceCalculator);
+            var results = spatialSearch.GetSpatialResultsByDistance(new Location(lat, longitude), radius, maxResults);
+            return this.Json(results);
+        }
