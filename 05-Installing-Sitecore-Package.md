@@ -16,6 +16,6 @@ If you would like to test out the Spatial Search try the following steps:
 3. Create some new Sitecore items based on your new template under `/sitecore/content/Home`
 * Enter a Lat, Long and PlaceName for each
 * Try this website for Lat Long lookup: http://www.latlong.net/
-4. Edit the Home item (/sitecore/content/Home)  and add the rendering called "Spatial Results Test" to the placeholder "page-body".  (_Ensure your Layout has this placeholder_)
+4. Edit the Home item presentation details (/sitecore/content/Home)  and add the rendering called "Spatial Results Test" to the placeholder "page-body".  (_Ensure your Layout has this placeholder_)
 5. Publish all items just created and updated. 
 6. Load the homepage, you should see a list of the spatial items just created and there distances from QLD Australia. 
