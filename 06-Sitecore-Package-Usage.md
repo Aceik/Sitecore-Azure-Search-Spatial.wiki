@@ -21,10 +21,13 @@ or
 `Aceik.Foundation.CloudSpatialSearch.IndexRead.Searching.Services.SpatialSearchToLinqService`
 
 Both of these implement the interface ISpatialSearchService
-- SpatialSearchService  - Directly queries the Azure Search Index.
-                        - Ordering and results limits are all adjustable.
-- SpatialSearchToLinqService  - Uses Sitecore's ContentSearchManager to provide a LINQ based implementation. 
-                              - Ordering not working and capped at 50 results due to Sitecore Query implementation stripping these additional parameters out.  
+- SpatialSearchService  
+- Directly queries the Azure Search Index.
+- Ordering and results limits are all adjustable.
+
+- SpatialSearchToLinqService  
+- Uses Sitecore's ContentSearchManager to provide a LINQ based implementation. 
+- Ordering not working and capped at 50 results due to Sitecore Query implementation stripping these additional parameters out.  
 
 
 
