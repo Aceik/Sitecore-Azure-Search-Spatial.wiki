@@ -2,7 +2,8 @@
 
 Firstly make sure you have disabled the Lucene configurations and enabled the Azure configs.
 
-1. If you wish to change the name of the field that stores you geo-coordinates (GeoJson) can be changed in the files:
+## Index Field Name
+If you wish to change the name of the field that stores you geo-coordinates (GeoJson) can be changed in the files:
 Foundation.CloudSpatialSearch.config
 
 - Update the setting 
@@ -12,10 +13,14 @@ This prefix will control which fields are considered to be EDM.GeographyPoint by
 Your indexed EDM.GeographyPoint field will be constructed with the Prefix + this setting = "geo_location"
 - Locate the file SpatialSearchResultItem.cs and change the [JsonProperty("geo_location")]  for deserialsation.
 
-2. If you wish to change the name of the new index. 
+## Index Name
+If you wish to change the name of the new index. 
 - Update Foundation.CloudSpatialSearch.Master.Index.config  or Foundation.CloudSpatialSearch.Web.Index.config
-- Change the ID attribute index node.  <index id="$(developerName)master_geo_index"
-- As this is a cloud index you may want each developer connecting to the index to have a different index name. In this case set new variable <sc.variable name="developerName" value="developer_" />
+- Change the ID attribute index node.  `<index id="$(developerName)master_geo_index"`
+- As this is a cloud index you may want each developer connecting to the index to have a different index name. In this case set new variable `<sc.variable name="developerName" value="developer_" />` in the file Foundation.CloudSpatialSearch.config
+- Also change the file Aceik.Foundation.CloudSpatialSearch.IndexRead.Searching.IndexConfiguration.cs
+ `public string IndexName => Sitecore.Configuration.Settings.GetSetting("developerName") + "{0}_geo_index";`
+
 
 
 
