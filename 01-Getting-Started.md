@@ -16,13 +16,18 @@ All other resources are [as per habitat resources guide.](https://github.com/Sit
 
 # Searching
 
-From within a controller action: 
+Example from within a controller action: 
 
         public JsonResult GetMapPoints(double lat, double longitude, double radius, int maxResults = 50)
         {
             IIndexConfiguration indexConfig = new IndexConfiguration();
             IDistanceCalculatorService distanceCalculator = new DistanceCalculatorService();
             ISpatialSearchService spatialSearch = new SpatialSearchService(indexConfig, distanceCalculator);
-            var results = spatialSearch.**GetSpatialResultsByDistance**(new Location(lat, longitude), radius, maxResults);
+            var results = spatialSearch.GetSpatialResultsByDistance(new Location(lat, longitude), radius, maxResults);
             return this.Json(results);
         }
+
+_Ideally IIndexConfiguration, IDistanceCalculatorService and ISpatialSearchService are injected using a DI container._
+
+Key Search method:
+`var results = spatialSearch.GetSpatialResultsByDistance(new Location(lat, longitude), radius, maxResults);`
