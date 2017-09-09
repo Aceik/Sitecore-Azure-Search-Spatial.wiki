@@ -19,3 +19,13 @@ If you would like to test out the Spatial Search try the following steps:
 4. Edit the Home item presentation details (/sitecore/content/Home)  and add the rendering called "Spatial Results Test" to the placeholder "page-body".  (_Ensure your Layout has this placeholder_)
 5. Publish all items just created and updated. 
 6. Load the homepage, you should see a list of the spatial items just created and the distances from QLD Australia. 
+
+
+1) Install Sitecore instance with SIM.
+2) Add the Azure Search Connection string
+3) Turn on Azure Search index configs and turn off lucene
+4) Install package "Sitecore Azure Search Geo Spatial-v1.0.zip"
+5) Install package "Sitecore-Azure-Search-Spatial  Installation Demo-v1.0.zip"
+6) Publish Entire Site
+7) Rebuild Indexes the indexes "web_geo_index" and "master_geo_index"
+8) Test out the homepage
