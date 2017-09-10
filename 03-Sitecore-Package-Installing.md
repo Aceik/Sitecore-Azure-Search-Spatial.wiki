@@ -1,13 +1,13 @@
 Instructions for installing the Sitecore Package. 
 
 ## # [v1.0](https://github.com/Aceik/Sitecore-Azure-Search-Spatial/blob/master/lib/Package/Sitecore%20Azure%20Search%20Geo%20Spatial-v1.0.zip)   (Compatible with Sitecore 8.2) 
-- Switch on Azure Search Configs.  
-- Add a new connection string for Azure Search into the connectionstrings.config  [Instructions Here.](./03-Settings-and-Customisations)
+- Switch on Azure Search Configs.  [Read More](./05-Turn-on-the-Azure-Search-Configs)
+- Add a new connection string for Azure Search into the connectionstrings.config  [Instructions Here.](./04-Settings-and-Customisations)
 - Install the package. 
-- Rebuild all the indexes via the control panel.  
+- Rebuild the indexes ending with "geo_index" via the control panel.  
 - Verify indexes are visible in Azure Portal.
 
-### Installation with Demo
+### Installation with Demo package
 If you would like to test out the Spatial Search try the following steps:
 1) Install Sitecore instance with SIM.
 2) Add the Azure Search Connection string
