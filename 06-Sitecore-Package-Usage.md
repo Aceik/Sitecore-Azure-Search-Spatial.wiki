@@ -1,4 +1,4 @@
-This page assumes that you [have already installed the Sitecore Package.](05-Installing-Sitecore-Package)
+This page assumes that you [have already installed the core Sitecore Package.](05-Installing-Sitecore-Package) and not the spatial demo package. After installing the core package if you then want to use its features you can follow these steps: 
 
 ## Setup
 1. Create a new template that inherits from the following templates 
