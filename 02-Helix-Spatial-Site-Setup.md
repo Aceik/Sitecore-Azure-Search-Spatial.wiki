@@ -1,7 +1,6 @@
 # Helix Prerequisites
 * This helix project is configured with Sitecore 8.2.5
 * It does not require WFFM (as compared to the habitat example site)
-All other resources are [as per habitat resources guide.](https://github.com/Sitecore/Habitat/wiki/02-Resources)
 
 # Helix Settings
 
@@ -11,15 +10,13 @@ Source location: C:\projects\spatial\
 Website location: C:\websites\sc82u5.dev.local\
 Website URL: http://sc85u5.dev.local/
 
-Setup is based on the habitat sample project. So please head on over to: 
-[01 Getting Started ](https://github.com/Sitecore/Habitat/wiki/01-Getting-Started) on the habitat github repo.
-
+Required resources are based on the habitat sample project. So please head on over to: 
+[02-Resources](https://github.com/Sitecore/Habitat/wiki/02-Resources) on the habitat github repo before proceeding. 
 
 
 # Sitecore Package Prerequisites
 * Sitecore 8.2
 * Azure Search Index Provider enabled. 
-
 
 # Setup Steps
 Use this page if your familar with setting up Helix based solutions.  A good starting point would be to have at least setup [habitat](https://github.com/Sitecore/Habitat) before.
