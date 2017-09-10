@@ -9,7 +9,7 @@ Please note you don't need to install the Sitecore packages if you are building 
 - Rebuild the indexes ending with "geo_index" via the control panel.  
 - Verify indexes are visible in Azure Portal.
 
-### Installation with Demo package
+### Installation with [Demo package](https://github.com/Aceik/Sitecore-Azure-Search-Spatial/blob/master/lib/Package/Sitecore-Azure-Search-Spatial%20Installation%20Demo-v1.0.zip)
 If you would like to test out the Spatial Search try the following steps:
 1) Install Sitecore instance with SIM.
 2) Add the Azure Search Connection string
