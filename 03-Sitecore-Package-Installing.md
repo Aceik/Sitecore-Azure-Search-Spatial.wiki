@@ -1,5 +1,7 @@
 Instructions for installing the Sitecore Package. 
 
+**Please note you don't need to install the Sitecore packages if you are building the source Helix solution.  The packages just provide another means to setup on an environment. **
+
 ## # [v1.0](https://github.com/Aceik/Sitecore-Azure-Search-Spatial/blob/master/lib/Package/Sitecore%20Azure%20Search%20Geo%20Spatial-v1.0.zip)   (Compatible with Sitecore 8.2) 
 - Switch on Azure Search Configs.  [Read More](./05-Turn-on-the-Azure-Search-Configs)
 - Add a new connection string for Azure Search into the connectionstrings.config  [Instructions Here.](./04-Settings-and-Customisations)
