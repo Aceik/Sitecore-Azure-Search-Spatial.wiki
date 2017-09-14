@@ -16,7 +16,9 @@ If you would like to test out the Spatial Search try the following steps:
 3) Turn on Azure Search index configs and turn off lucene
 4) Install package "Sitecore Azure Search Geo Spatial-v1.0.zip"
 5) Install package "Sitecore-Azure-Search-Spatial  Installation Demo-v1.0.zip"
+
 **Please note that Azure Search Configs must be turned on an Lucene configs turned off before installing the demo package.** 
+
 6) Publish Entire Site
 7) Rebuild Indexes the indexes "web_geo_index" and "master_geo_index"
 8) Test out the homepage
