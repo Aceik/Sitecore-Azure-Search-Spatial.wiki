@@ -1,7 +1,7 @@
-*Question: I just tried installing the package, and I got an error.  In the log it says:
+***Question**: I just tried installing the package, and I got an error.  In the log it says:
 Could not find configuration node: contentSearch/indexConfigurations/defaultLuceneIndexConfiguration
 
-* Answer:  Make sure all the Azure configs are enabled and all the Lucene configs are disabled inside the App_Config folder. 
+* **Answer**:  Make sure all the Azure configs are enabled and all the Lucene configs are disabled inside the App_Config folder. 
 
 * Now when I try to open the Content Editor I get the error: [InvalidOperationException: Index has not been initialized.]
    Sitecore.ContentSearch.Azure.CloudSearchProviderIndex.EnsureInitialized() +76
