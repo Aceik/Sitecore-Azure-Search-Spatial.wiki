@@ -34,6 +34,6 @@ Setup is based on the habitat sample project. So please head on over to:
 All other resources are [as per habitat resources guide.](https://github.com/Sitecore/Habitat/wiki/02-Resources)
 
 # Sitecore Package Prerequisites
-* Sitecore 8.2
+* Sitecore 8.2 Update 1 (The initial release does not include the Azure Configs)
 * Azure Search Index Provider enabled. 
 
