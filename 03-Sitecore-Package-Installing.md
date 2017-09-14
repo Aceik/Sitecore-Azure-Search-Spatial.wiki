@@ -22,3 +22,6 @@ If you would like to test out the Spatial Search try the following steps:
 6) Publish Entire Site
 7) Rebuild Indexes the indexes "web_geo_index" and "master_geo_index"
 8) Test out the homepage
+* If the map does not load and you get an google api key error in the console you may need to install your own Google API Key. Open up `\sc82u5.dev.local\Website\Scripts\Maps\maps.js` and on line 42 add in the Google Maps API key. You will need to generate this [with your google account.](https://developers.google.com/maps/documentation/javascript/get-api-key)
+
+`fileref.setAttribute("src", "https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=MapModule.initMaps");`
