@@ -1,4 +1,4 @@
-There are two ways to enable Azure Search.  _Please note you must have Sitecore 8.2 Update 1 and later. _
+There are two ways to enable Azure Search.  This only applies to Sitecore 8.2 Update 1 and later.
 
 1. Perform the installation instructions on the official instructions on this [Sitecore page] (https://doc.sitecore.net/sitecore_experience_platform/setting_up_and_maintaining/search_and_indexing/configure_azure_search).  If you just installing using the Sitecore installation packages and don't have gulp available you may choose this method.
 
